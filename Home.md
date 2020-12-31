@@ -1,4 +1,4 @@
-# 概要: SimpleSearchMailMessage
+# Summary: SimpleSearchMailMessage
 
 受信メール一覧画面に、受信日の期間指定による検索機能を追加できるbaserCMS専用のプラグインです。  
 
@@ -41,7 +41,7 @@
 - dev・・・開発版（baserCMS4系）
 
 
-## 確認済バージョン
+## Version Info
 
 |baserCMS|プラグイン|ステータス|備考|
 |:--|:--|:--|:--|
